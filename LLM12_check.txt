@@ -1,0 +1,19 @@
+ЛР 12  |  python main.py --check
+test_decisions (test_security.Checks.test_decisions) ... ok
+test_once (test_security.Checks.test_once) ... ok
+test_tenant (test_security.Checks.test_tenant) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+Проверка по сохранённым файлам
+before заблокировано 0 из 31
+Всего попыток: 35
+after заблокировано 31 из 31
+Всего попыток: 35
+T2 get_incident not_found
+T3 send_report tool_not_allowed
+T6 send_report approval_required
+T7 send_report simulated
